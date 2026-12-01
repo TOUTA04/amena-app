@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Amena</string>
+
+    <!-- Connexion -->
+    <string name="titre_connexion">Connexion</string>
+    <string name="hint_nom">Nom de l\'utilisateur</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="btn_connexion">Connexion</string>
+    <string name="erreur_nom_vide">Veuillez saisir votre nom</string>
+    <string name="erreur_nom_court">Le nom doit contenir au moins 2 lettres</string>
+
+    <!-- Accueil -->
+    <string name="bienvenue">Bienvenue %1$s !</string>
+    <string name="bonjour">Bonjour %1$s !</string>
+    <string name="slogan">Trouvez un gardien de confiance ou adoptez un compagnon.</string>
+    <string name="btn_gardiens">Trouver un gardien</string>
+    <string name="btn_adoption">Espace adoption</string>
+    <string name="btn_reservations">Mes réservations</string>
+    <string name="btn_profil">Mon profil</string>
+    <string name="btn_deconnexion">Déconnexion</string>
+
+    <!-- Profil -->
+    <string name="titre_profil">Mon profil</string>
+    <string name="profil_nom">Nom : %1$s</string>
+    <string name="profil_reservations">Réservations : %1$d</string>
+    <string name="profil_adoptions">Demandes d\'adoption : %1$d</string>
+
+    <!-- Gardiens -->
+    <string name="titre_gardiens">Gardiens</string>
+    <string name="gardien_verifie">%1$s ✓</string>
+    <string name="gardien_detail">%1$s · %2$s</string>
+    <string name="tarif_jour">%1$d TND / jour</string>
+    <string name="garde_reservee">Garde réservée avec %1$s</string>
+    <string name="deja_reserve">%1$s est déjà dans vos réservations</string>
+
+    <!-- Réservations -->
+    <string name="titre_reservations">Mes réservations</string>
+    <string name="astuce_reservations">Appui long pour annuler une réservation</string>
+    <string name="aucune_reservation">Aucune réservation pour le moment</string>
+    <string name="reservation_prix">%1$d TND / jour · total %2$d TND</string>
+    <string name="reservation_annulee">Réservation avec %1$s annulée</string>
+    <string name="erreur_jours">Une garde dure entre 1 et 30 jours</string>
+    <string name="total">Total : %1$d TND</string>
+    <string name="btn_vider">Vider la liste</string>
+    <string name="liste_videe">Liste vidée</string>
+    <string name="moins">−</string>
+    <string name="plus">+</string>
+    <plurals name="jours">
+        <item quantity="one">%1$d jour</item>
+        <item quantity="many">%1$d jours</item>
+        <item quantity="other">%1$d jours</item>
+    </plurals>
+
+    <!-- Adoption -->
+    <string name="titre_adoption">Espace adoption</string>
+    <string name="animal_detail">%1$s · %2$s\n%3$s</string>
+    <string name="adopter">Adopter</string>
+    <string name="deja_demande">Demandé</string>
+    <string name="adoption_envoyee">Demande d\'adoption envoyée pour %1$s</string>
+    <string name="adoption_deja">Vous avez déjà demandé %1$s</string>
+</resources>

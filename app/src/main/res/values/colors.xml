@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Charte graphique Amena -->
+    <color name="vert_canard">#1E7F74</color>
+    <color name="orange">#F28C38</color>
+    <color name="encre">#1D2B36</color>
+    <color name="ardoise">#6B7785</color>
+    <color name="creme">#F7F5F0</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="separateur">#DCD8CE</color>
+</resources>

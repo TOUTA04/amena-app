@@ -1,0 +1,9 @@
+{
+  "gardiens": [
+    {"nom": "Sarra B.", "ville": "Tunis", "especes": "Chat, Chien", "tarif": 35, "verifie": true},
+    {"nom": "Youssef K.", "ville": "Ariana", "especes": "Chien", "tarif": 30, "verifie": true},
+    {"nom": "Mariem H.", "ville": "La Marsa", "especes": "Chat, Lapin", "tarif": 25, "verifie": true},
+    {"nom": "Ahmed T.", "ville": "Sousse", "especes": "Oiseau, Chat", "tarif": 20, "verifie": false},
+    {"nom": "Ines M.", "ville": "Nabeul", "especes": "Chien, Chat, Lapin", "tarif": 40, "verifie": true}
+  ]
+}

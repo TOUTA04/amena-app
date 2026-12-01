@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Amena" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vert_canard</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="colorSecondary">@color/orange</item>
+        <item name="android:colorBackground">@color/creme</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

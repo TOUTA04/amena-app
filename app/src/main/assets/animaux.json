@@ -1,0 +1,8 @@
+{
+  "animaux": [
+    {"nom": "Mimi", "espece": "Chat", "age": "2 ans", "association": "SPA Tunis"},
+    {"nom": "Rex", "espece": "Chien", "age": "4 ans", "association": "Association Patte Blanche"},
+    {"nom": "Caramel", "espece": "Lapin", "age": "1 an", "association": "Refuge Ariana"},
+    {"nom": "Luna", "espece": "Chat", "age": "6 mois", "association": "SPA Tunis"}
+  ]
+}
